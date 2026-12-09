@@ -1,0 +1,12 @@
+{
+  "name": "RTK GCP",
+  "webodmMinVersion": "2.9.4",
+  "description": "A starting point for RTK ground control point workflows in WebODM.",
+  "version": "0.1.0",
+  "author": "Leo Soliz",
+  "repository": "https://github.com/leosoliz/rtk-gcp",
+  "tags": ["rtk", "gcp", "surveying"],
+  "homepage": "https://github.com/leosoliz/rtk-gcp",
+  "experimental": true,
+  "deprecated": false
+}
